@@ -7,7 +7,7 @@ Northeastern University has a shuttle service from dusk to dawn which can be ava
 As part of our Web Development course, we plan to solve this problem by creating a virtual queue service which will allow students to queue up for the shuttle without having to physically stand in line. The students can sign up using their husky ID and add themselves to the queue. Each shuttle has a capacity of 10 seats and so the first 10 students in the queue will be notified 10 minutes before the shuttle arrives to get ready to leave and again 5 minutes before the shuttle as a second reminder. Once the student arrives at the Snell library to board the shuttle, they can check-in through our web app. The driver can view the list of students who have checked-in and let them into the van. The app will then show the driver the shortest route for drop-off using the address stored in the student's profile and guide the driver using maps.
 
 ### Domain Objects
-* Reservation
-* Ride
-* Route
+* Reservation: Reserving a seat in NUPD shuttle for a specific slot
+* Ride: This portrays the details of ride including the departure time, driver's name, vehicle's registration number, etc 
+* Route: This is the shortest-route created by traversing the location of students travelling in shuttle
 
