@@ -47,4 +47,10 @@ Admin schedules the rides
 Driver -> Ride    
 Driver changes the status of the ride based on which students next in line are notified that the ride is approaching
     
-    
+### Domain to domain relationships
+
+Ride -> Reservation
+A ride can have multiple reservations
+
+Ride -> Route
+A ride is assigned to one and only one route
