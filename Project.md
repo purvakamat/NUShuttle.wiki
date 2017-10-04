@@ -20,3 +20,31 @@ As part of our Web Development course, we plan to solve this problem by creating
 * Students: Can create/update/delete account, reserve a seat, view itinerary, view rides
 * Driver: Can create/update account, notify and check-in students, create route
 * Shuttle-station: Can monitor rides, notify drivers for dangers, check-in drivers
+
+### User relations with other users   
+
+Admin - > Driver    
+Admin schedules shuttle rides and assigns drivers to the rides.   
+   
+Driver -> Student   
+- Driver checks-in a student after boarding the van   
+- Driver notifies students that the ride is arriving   
+    
+### User relations with domain objects   
+   
+Student -> Reservation    
+Student makes a reservation by adding self to the shuttle queue    
+    
+Students -> Route   
+Student adds an address to their profile which is used to create the route    
+    
+Admin -> Reservation    
+Admin holds the right to change the size of the shuttle queue     
+     
+Admin -> Ride    
+Admin schedules the rides    
+    
+Driver -> Ride    
+Driver changes the status of the ride based on which students next in line are notified that the ride is approaching
+    
+    
