@@ -11,3 +11,12 @@ As part of our Web Development course, we plan to solve this problem by creating
 * Ride: This portrays the details of ride including the departure time, driver's name, vehicle's registration number, etc 
 * Route: This is the shortest-route created by traversing the location of students travelling in shuttle
 
+### Human Users
+* Students: Students would be using this website to reserve a seat in shuttle
+* Driver: Drivers would check-in the students and drop them at their location safely
+* Shuttle-station: Shuttle-station would manage the rides of shuttle
+
+### Goals to be accomplished
+* Students: Can create/update/delete account, reserve a seat, view itinerary, view rides
+* Driver: Can create/update account, notify and check-in students, create route
+* Shuttle-station: Can monitor rides, notify drivers for dangers, check-in drivers
