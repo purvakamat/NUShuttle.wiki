@@ -1,1 +1,1 @@
-!(https://github.com/purvakamat/NUShuttle/NUShuttle_Class_Diagram.png)
+![Class Diagram](https://github.com/purvakamat/NUShuttle/blob/master/NUShuttle_Class_Diagram.png)
