@@ -1,4 +1,4 @@
-![Class Diagram](https://github.com/purvakamat/NUShuttle/blob/master/NUShuttle_Class_Diagram.png)
+![Class Diagram](https://github.com/purvakamat/NUShuttle/blob/master/design/NUShuttle_Class_Diagram.png)
     
 The project design consists of five main components Driver, Student, Admin, Ride and Queue Slot.
 
