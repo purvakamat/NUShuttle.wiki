@@ -1,7 +1,7 @@
 ## Proof of Concept
 
 For this project we are using two Google maps APIs
-1. _Location Autocomplete API _   
+1. _Location Autocomplete API_   
 This API will be used by students to select a drop off location for the shuttle.     
 2. _DirectionService API_      
 This API will be used by the app to calculate the optimum route between multiple drop off locations.     
