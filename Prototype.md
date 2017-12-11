@@ -11,9 +11,15 @@ Approach:
 * Enter the respective Driver's details
 * You can see the new Driver added to the Driver's list 
 
-
 2. A Driver can update the status of student in a particular ride like "Check In" when he displays his Northeastern id and marking him "No Show" when the student does not turn up on time.
 
+Approach: 
+* Go to [https://nushuttle.herokuapp.com/login](https://nushuttle.herokuapp.com/login)
+* Enter the credentials { username: "bob", password: "bob"}
+* Driver will see the list of all the Rides assigned to him
+* Click on the time slot for which the Driver wants to start the ride
+* Driver will have a view of all the students registered with the ride and their respective drop off locations
+* Driver can check in each student and once done can find the shortest path
 
 ## User to Domain relations
 There are    user to domain relations in our application:
