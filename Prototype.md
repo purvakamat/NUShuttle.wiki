@@ -1,6 +1,6 @@
 ## User to User relations
 
-There are ## two user to user relations in our application:
+There are **two** user to user relations in our application:
 1. Admin can create Driver's for the Shuttle service as well as edit their attributes.
 
 ### Approach: 
@@ -22,7 +22,7 @@ There are ## two user to user relations in our application:
 * Driver can check in each student and once done can find the shortest path
 
 ## User to Domain relations
-There are ## five user to domain relations in our application:
+There are **five** user to domain relations in our application:
 1. An Admin can create a Ride schedule for the students to be dropped off at their locations on particular time slot.
 
 ### Approach:
@@ -40,6 +40,13 @@ There are ## five user to domain relations in our application:
 * Assign a Driver to the associated Ride
 
 3. Students can book a ride in a particular queue on the needed time slot
-4. Students can drop the booked ride if they feel they can't make it on time
-5. A Driver can check the students part of ride and find the shortest path for drop off locations
+
+### Approach:
+* Go to [https://nushuttle.herokuapp.com/login](https://nushuttle.herokuapp.com/login)
+* Enter the credentials { username: "purva", password: "purva"}
+* Select the Ride time slot according to your schedule
+* Enter the drop off location in the "Text Box" and after selecting it from the list, cross check the marker on the map
+* A slot will be booked for the user for that particular Ride
+* If the option present in "View My Ride", please drop off that ride and repeat the same process
+
 
