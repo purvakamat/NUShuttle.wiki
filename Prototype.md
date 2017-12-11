@@ -22,7 +22,7 @@ There are **two** user to user relations in our application:
 * Driver can check in each student and once done can find the shortest path
 
 ## User to Domain relations
-There are **five** user to domain relations in our application:
+There are **three** main user to domain relations in our application:
 1. An Admin can create a Ride schedule for the students to be dropped off at their locations on particular time slot.
 
 ### Approach:
