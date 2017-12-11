@@ -2,6 +2,16 @@
 
 There are two user to user relations in our application:
 1. Admin can create Driver's for the Shuttle service as well as edit their attributes.
+
+Approach: 
+* Go to [https://nushuttle.herokuapp.com/login](https://nushuttle.herokuapp.com/login)
+* Enter the credentials { username: "admin", password: "admin"}
+* Click the icon on the bottom left to visit the Driver's list
+* Click on the "+" icon on the top right to add a Driver
+* Enter the respective Driver's details
+* You can see the new Driver added to the Driver's list 
+
+
 2. A Driver can update the status of student in a particular ride like "Check In" when he displays his Northeastern id and marking him "No Show" when the student does not turn up on time.
 
 
