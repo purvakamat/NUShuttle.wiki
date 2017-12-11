@@ -1,6 +1,6 @@
 Admin Role: {username: "admin", password: "admin"}
-Role 1 Student: {username: "alice", password: "alice"}
-Role 2 Driver: {username: "bob", password: "bob"}
+Role 1 Student: {username: "alice", password: "alice"}, {username: "charlie", password: "charlie"}
+Role 2 Driver: {username: "bob", password: "bob"}, {username: "dan", password: "dan"}
 Anonymous User: {No credentials required}
 
 There are three API calls in the application:
