@@ -27,7 +27,11 @@ _3. A user views details of a particular domain object listed in the search resu
 * Search for your drop off location by entering the start of your address in the input box
 * Student can see the details of drop off location on the map
 
-4. A user views all domain objects related to the user: Driver can see 
+_4. A user views all domain objects related to the user: Driver can see the Rides assigned as well as students associated with each ride for shortest path route.
+* Go to Login Page and enter Driver credentials
+* Driver will see the list of Rides in the dashboard
+* Driver will select 
+
 
 
 
