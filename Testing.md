@@ -10,18 +10,18 @@ There are three API calls in the application:
 
 Login Page: [https://nushuttle.herokuapp.com/login](https://nushuttle.herokuapp.com/login)
 
-1. A user related to another user: Admin can assign Rides to Driver.
+_1. A user related to another user: Admin can assign Rides to Driver._
 * Go to Login Page and enter the Admin credentials
 * Chose a ride from the ride-list and add a Driver to the ride by selecting the Driver name from the available list
 * Update the ride information and check the ride list for the same
 
-2. A user searches for list of domain objects that match a criteria: Student searches for his Drop Off address
-* Go to Login Page and enter Student credentials
+_2. A user searches for list of domain objects that match a criteria: Student searches for his Drop Off address_
+_* Go to Login Page and enter Student credentials_
 * Book a Ride for the required time slot
 * Search for your drop off location by entering the start of your address in the input box
 * Select the address which matches your criteria
 
-3. A user views details of a particular domain object listed in the search results: Student finds the details of the drop off location in the map
+_3. A user views details of a particular domain object listed in the search results: Student finds the details of the drop off location in the map_
 * Go to Login Page and enter Student credentials
 * Book a Ride for the required time slot
 * Search for your drop off location by entering the start of your address in the input box
