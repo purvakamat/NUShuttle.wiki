@@ -12,8 +12,8 @@ Here you will find a design of our application's data models and how they relate
 The POC page provides links to the API tests we did for all the third party APIs we use in the project and also a link to the project prototype. 
 
 **Project Team:**
-- _Nisarg Shah_
-- _Vishal Kotak_
+- _Nisarg Hareshbhai Shah_
+- _Vishal Sanjiv Kotak_
 - _Purva Kamat_
 
 
